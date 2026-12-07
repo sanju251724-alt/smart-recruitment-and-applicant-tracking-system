@@ -280,16 +280,4 @@ Your current project provides recruitment management functionality. Some possibl
 - Recruitment analytics.
 - Candidate ranking.
 
-These are proposed improvements, not features that I can confirm are already implemented.
 
-# **11. One-minute project explanation for your presentation**
-
-TrackHire is an Applicant Tracking System developed using React.js for frontend development and Python Django for backend development. The main objective of this project is to simplify the recruitment process.
-
-It provides different user roles, including admin, recruiter, candidate and interviewer. Recruiters can create job vacancies, candidates can search and apply for jobs by uploading their resumes, and recruiters can manage applications. The system also provides interview and feedback management functionality.
-
-We use Django REST Framework for API communication and SQLite for database management. JWT authentication is used for user authentication.
-
-The main purpose of TrackHire is to make the recruitment process more organized, efficient and easier to manage.
-
-**Important:** This explanation is based on your uploaded project's structure and functionality, not on assumed AI features. It is written without programming code so you can use it to understand and explain your project in class or during your viva.
