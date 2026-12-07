@@ -1,14 +1,6 @@
 # smart-recruitment-and-applicant-tracking-system
-Sure! I'll explain your **TrackHire – Applicant Tracking System (ATS)** completely in simple English, **without showing any programming code**.
 
-I'll focus on:
 
-- What each file does.
-- Why that file is used.
-- How the functionality works.
-- How the frontend and backend communicate.
-- How information is stored in the database.
-- How the complete project works step by step.
 
 # **1. Project introduction**
 
