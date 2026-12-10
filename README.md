@@ -268,16 +268,6 @@ This communication makes the application dynamic.
 7. Supports interview and feedback management.
 8. Makes recruitment information easier to access.
 
-# **10. Limitations and future enhancements**
 
-Your current project provides recruitment management functionality. Some possible improvements are:
-
-- AI-based resume screening.
-- Automatic resume and job-description matching.
-- Candidate skill analysis.
-- Automated interview scheduling.
-- Email notifications.
-- Recruitment analytics.
-- Candidate ranking.
 
 
